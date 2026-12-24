@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.0.0 — 2026-12-24
+
+Corrects the defects found by execution tests of an earlier build.
+
+**Behaviour changes**
+
+- **Hard gates:** new section that sets intake, branch, plan approval and completion rules above the steps. The user's instructions and project rules take precedence over the skill's defaults.
+- **Plan approval is always required** before source edits, unless the request or the project's rules pre-approve the milestone.
+- **Consent first:** the skill asks before it runs `ccusage` (now pinned, not `@latest`), builds a graph, or installs a Git hook.
+- **Result block:** every run ends with a fixed `STATUS` block (`COMPLETE`, `PARKED`, `BLOCKED` or `FAILED`).
+- **Evidence table:** every required check needs a result and proof. A blocked or unrun check prevents `COMPLETE`.
+- **Design gate:** screens with a mockup need a side-by-side comparison before handover.
+
+**Added**
+
+- `references/operational-safeguards.md`: commit isolation, a secret screen that does not print values, test-count checks, clean-checkout verification, bounded retries, and process ownership.
+- No `rebase`, `--amend` or `--autostash` while unrelated work is in the checkout.
+- Rules for log locations, credentials committed before the milestone, and changes to a project's own gates.
+
+**Fixed**
+
+- Retry history is kept in the final memory entry.
+- `/code-review` is listed under step 6, where it runs. The companion table used to say step 9.
+- Corrected the `find-skills` install command, and documented that `/security-review` needs `origin/HEAD`.
+
 ## 1.2.0 — 2026-07-12
 
 - Robustness & gap fixes across the entire flow:
