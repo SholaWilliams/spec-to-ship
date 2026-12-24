@@ -6,7 +6,7 @@ The skill writes missing project docs first. It then implements the milestone, r
 
 ## Release status
 
-**2.0.0.** Structural checks pass on this version. The execution tests ran on an earlier build and have not been repeated on this one. See [Validation](#validation) and the [changelog](CHANGELOG.md).
+**2.0.1.** Structural checks pass on this version. The execution tests ran on an earlier build and have not been repeated on this one. See [Validation](#validation) and the [changelog](CHANGELOG.md).
 
 ## Requirements
 

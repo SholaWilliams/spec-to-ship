@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1 — 2026-12-24
+
+- **Model routing:** routes work by how easily a mistake is caught, instead of by claims about each model. Fact checks are split into lookup (cheapest model, returns link and quote) and judgment (main session).
+- The skill no longer suggests a cheaper main model after every plan. It does so only when the user wants to save money or usage.
+- Removed repeated rules, including the Output section. Each rule now has one main location; the requirements are unchanged.
+
 ## 2.0.0 — 2026-12-24
 
 Corrects the defects found by execution tests of an earlier build.
